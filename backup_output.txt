@@ -1,0 +1,8 @@
+Backup created successfully!
+Source: /root/DeveloperPortfolio
+Backup: /root/DeveloperPortfolio_Backups/backup_2026-11-28_10-38-57.tar.gz
+Size: 4.0K
+
+Usage: ./backup.sh <directory>
+
+Error: Directory does not exist: /root/NotExistingFolder

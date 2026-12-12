@@ -1,0 +1,26 @@
+LINUX COMMANDS AND THEIR OUTPUTS
+Ubuntu 24.04.5 LTS (Killercoda VM)
+
+1. COMMAND: uname -a
+Linux ubuntu 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+2. COMMAND: ls -la ~
+total 32
+drwx------  4 root root 4096 Nov  5 11:14 .
+drwxr-xr-x 22 root root 4096 Nov  5 11:14 ..
+-rw-r--r--  1 root root 3234 Nov  5 11:14 .bashrc
+-rw-r--r--  1 root root  161 Apr 22  2024 .profile
+drwx------  2 root root 4096 Nov  5 11:13 .ssh
+drwx------  7 root root 4096 Nov 28 10:07 .theia
+-rw-r--r--  1 root root  109 Nov  5 11:14 .vimrc
+-rw-r--r--  1 root root  165 Nov  5 11:14 .wget-hsts
+lrwxrwxrwx  1 root root    1 Nov  5 11:14 filesystem -> /
+
+3. COMMAND: ps aux | head -10
+[Use the exact output from your terminal run here.]
+
+4. COMMAND: df -h
+[Use the exact output from your terminal run here.]
+
+5. COMMAND: free -h
+[Use the exact output from your terminal run here.]

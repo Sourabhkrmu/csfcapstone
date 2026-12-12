@@ -1,0 +1,26 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Zishan Zaffar
+Date: Sat Nov 28 10:29:10 UTC 2026
+
+CPU INFORMATION
+----------------------------------
+CPU(s):                                  1
+Model name:                              Intel Xeon E312xx (Sandy Bridge, IBRS update)
+
+MEMORY INFORMATION
+----------------------------------
+Total Memory: 1.9Gi
+Used Memory: 447Mi
+
+TOP 3 CPU-CONSUMING PROCESSES
+----------------------------------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        2612  0.2  5.5 297300 107676 ?       S    10:06   0:02 bpftrace /var/cache/.kc/kcev-exec.bt
+root        1233  0.1  0.4  12420  8960 ?        Ss   09:52   0:03 sshd: root@notty
+root        1307  0.1  2.8 1243932 55920 ?       SNl  09:52   0:02 /opt/theia/node /opt/theia/node_modules/@theia/core/lib/node/messaging/ipc-bootstrap --watchOptions={}
+
+==================================
+       END OF REPORT
+==================================
